@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+    {% block content %}
+        <h1>Login Details</h1>
+
+        {% for d in details %}
+        <p>
+            Email: <strong> {{ d.email}} </strong>
+
+        </p>
+        <p>
+            Password: {{d.password}}
+        </p>
+        <hr>
+        
+        {% endfor %}
+    {% endblock %}
